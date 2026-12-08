@@ -73,6 +73,7 @@ Full-stack appointment booking and management platform for MediSlot multi-specia
    Seeded accounts (`password123`):
    - **Patient**: `patient@medislot.com` (`role: "patient"`)
    - **Doctor**: `doctor@medislot.com` (`role: "doctor"`)
+   - **Admin**: `admin@medislot.com` (`role: "admin"`)
 
 ---
 

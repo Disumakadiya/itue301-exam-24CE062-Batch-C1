@@ -66,8 +66,21 @@ async function seed() {
       { upsert: true, new: true, runValidators: true }
     );
 
+    await User.findOneAndUpdate(
+      { email: 'admin@medislot.com' },
+      {
+        name: 'MediSlot Admin',
+        email: 'admin@medislot.com',
+        password: passwordHash,
+        phone: '9876509999',
+        role: 'admin',
+      },
+      { upsert: true, new: true, runValidators: true }
+    );
+
     console.log('Seeded doctor account: doctor@medislot.com / password123 (role: doctor)');
     console.log('Seeded patient account: patient@medislot.com / password123 (role: patient)');
+    console.log('Seeded admin account: admin@medislot.com / password123 (role: admin)');
     process.exit(0);
   } catch (err) {
     console.error('Seed error:', err);

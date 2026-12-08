@@ -17,3 +17,4 @@
 - [x] **Step 6**: React + Vite frontend (`/frontend`) — `AuthContext`, `NavBar`, `ProtectedRoute`, `AppointmentCard`, `LoginPage`, `BookAppointmentPage`, `MyAppointmentsPage`, `DoctorPanel` (Task 1 & Task 2)
 - [x] **Step 7**: Measured eager vs lazy-loaded `npm run build` bundle sizes (Task 2) and ran final backend verification after all edits
 - [x] **Step 8**: Completed `README.md` with run steps, MongoDB setup, Richardson Maturity Model level, bundle-size table, cache timing table, and scaling analysis
+- [x] **Step 9**: Created importable Postman Collection ([MediSlot_SetB.postman_collection.json](file:///c:/Users/DISU%20MAKADIYA/Downloads/AWF%2024CE062/MediSlot_SetB.postman_collection.json)) with auto-saved tokens, IDs, and cache/clash tests
